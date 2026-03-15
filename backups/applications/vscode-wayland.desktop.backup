@@ -1,0 +1,17 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=VS Code - Wayland
+Comment=Code Editing. Redefined.
+Exec=/home/adminbill/bin/restart-vscode-wayland.sh
+Icon=/usr/share/code/icons/icon.png
+Categories=Development;IDE;
+Terminal=false
+StartupNotify=true
+MimeType=text/plain;inode/directory;
+Keywords=vscode;
+Actions=new-window;
+
+[Desktop Action new-window]
+Name=New Window
+Exec=/home/adminbill/bin/restart-vscode-wayland.sh --new-window

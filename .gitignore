@@ -1,0 +1,15 @@
+# VS Code
+*.code-workspace
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs
+*.log
+
+# Node.js (if used later)
+node_modules/
+npm-debug.log*

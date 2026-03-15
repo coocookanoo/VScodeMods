@@ -1,0 +1,29 @@
+# ~/.bashrc: executed by bash for non-login shells.
+
+# If not running interactively, don't do anything
+case $- in
+    *i*) ;;
+      *) return;;
+esac
+
+# Prompt
+PS1="[\u@\h \W]\\$ "
+
+# Aliases
+alias ll='ls -alF'
+alias la='ls -A'
+alias l='ls -CF'
+
+# Source global definitions
+if [ -f /etc/bashrc ]; then
+    . /etc/bashrc
+fi
+export PATH="$HOME/.local/bin:$HOME/.npm-global/bin:$PATH"
+export PATH="$PATH:/home/adminbill/.lmstudio/bin"
+[ -f "/home/adminbill/.deno/env" ] && . "/home/adminbill/.deno/env"
+export LM_STUDIO_API_KEY="sk-lm-3ue6YJwd:mSy4oQBIXjfwYvXRRn7G"
+export LM_STUDIO_API_KEY=your_actual_key_here
+export GDK_BACKEND=wayland
+export QT_QPA_PLATFORM=wayland
+export XDG_SESSION_TYPE=wayland
+export WAYLAND_DISPLAY=/run/user/1000/wayland-0
